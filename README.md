@@ -4,6 +4,8 @@ Ecommerce responsive de zapatillas desarrollado con HTML, CSS y JavaScript modul
 
 > El checkout es una simulación de interfaz: no procesa pagos reales ni envía pedidos a un servidor.
 
+[![Demo en Vivo](https://img.shields.io/badge/Demo-Ver%20Sitio%20Web-brightgreen?style=for-the-badge&logo=githubpages)](https://danielcreux.github.io/Tienda-zapatillas/)
+
 ## Vista previa
 
 ### Escritorio
