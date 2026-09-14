@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SportStep: zapatillas premium para running, training, baloncesto y lifestyle.">
+    <meta name="theme-color" content="#F4F1EC">
+    <title>SportStep | Zapatillas Premium</title>
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/polish.css">
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap"></noscript>
+    <link rel="preload" as="image" href="assets/hero-sneaker-neutral-v3.webp" type="image/webp" fetchpriority="high">
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👟</text></svg>">
+</head>
+<body>
+    <!-- Mode Toggle -->
+    <div class="mode-toggle">
+        <button id="theme-toggle" class="theme-toggle-btn" type="button" aria-label="Activar tema oscuro" aria-pressed="false">
+            <i class="fas fa-sun"></i>
+            <i class="fas fa-moon"></i>
+            <span class="toggle-slider"></span>
+        </button>
+    </div>
+
+    <!-- Header -->
+    <header class="glass-header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="nav-brand">
+                    <div class="logo">
+                        <i class="fas fa-shoe-prints"></i>
+                        <h1>Sport<span class="gradient-text2">Step</span></h1>
+                    </div>
+                    <p class="tagline">Donde cada paso es una experiencia</p>
+                </div>
+
+                <div class="nav-menu" aria-label="Navegación principal">
+                    <a href="#coleccion">Colección</a>
+                    <a href="#coleccion" data-nav-filter="running">Running</a>
+                    <a href="#coleccion" data-nav-filter="lifestyle">Lifestyle</a>
+                    <a href="#nosotros">Sobre nosotros</a>
+                </div>
+                
+                <div class="nav-actions">
+                    <div class="search-container">
+                        <i class="fas fa-search search-icon"></i>
+                        <input type="search" class="search-input" placeholder="Buscar zapatillas..." aria-label="Buscar zapatillas">
+                    </div>
+                    
+                    <div class="action-buttons">
+                        <button class="action-btn wishlist-btn" id="wishlist-btn" type="button" aria-label="Abrir favoritos">
+                            <i class="far fa-heart"></i>
+                            <span class="action-count" id="wishlist-count">3</span>
+                        </button>
+
+                        <button class="action-btn user-btn" type="button" aria-label="Abrir cuenta">
+                            <i class="fas fa-user"></i>
+                        </button>
+
+                        <button class="action-btn cart-btn" id="cart-btn" type="button" aria-label="Abrir carrito, 0 productos">
+                            <i class="fas fa-shopping-bag"></i>
+                            <span class="action-count" id="cart-count">0</span>
+                        </button>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <div class="hero-kicker">
+                        <span>MÁS QUE ZAPATILLAS</span>
+                        <i aria-hidden="true"></i>
+                    </div>
+                    <h2 class="hero-title">
+                        <span>Eleva</span>
+                        <span>tu estilo</span>
+                    </h2>
+                    <p class="hero-subtitle">Diseño, comodidad y rendimiento en perfecto equilibrio. Zapatillas creadas para acompañarte en cada paso, dentro y fuera de la ciudad.</p>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="stat-number">50K+</span>
+                            <span class="stat-label">Clientes felices</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">4.9/5</span>
+                            <span class="stat-label">Valoración media</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">+100</span>
+                            <span class="stat-label">Modelos exclusivos</span>
+                        </div>
+                    </div>
+                    <button class="btn-primary explore-btn">
+                        Explorar colección
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+                
+                <div class="hero-visual">
+                    <div class="floating-shoe">
+                        <div class="hero-arch" aria-hidden="true"></div>
+                        <img src="assets/hero-sneaker-neutral-v3.webp" alt="Zapatilla SportStep premium en tonos blanco roto, piedra y taupe" class="hero-shoe" width="1200" height="800" fetchpriority="high" decoding="async">
+                        <div class="shoe-shadow" aria-hidden="true"></div>
+                        <div class="shoe-pedestal" aria-hidden="true">
+                            <span>UN PASO MÁS LEJOS</span>
+                            <i></i>
+                        </div>
+                        <p class="vertical-copy" aria-hidden="true">
+                            <span>MOVIMIENTO</span><span>QUE</span><span>INSPIRA</span>
+                        </p>
+                        <div class="slider-indicator" aria-label="Diapositiva 1 de 3">
+                            <strong>01</strong><i></i><span>02</span><span>03</span>
+                        </div>
+                    </div>
+                    <div class="hero-gradient"></div>
+                </div>
+            </div>
+        </div>
+
+        <section class="features-section hero-benefits" aria-label="Ventajas de compra">
+            <div class="container feature-cards">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-leaf"></i></div>
+                    <div><h3>Envío gratis</h3><p>En pedidos +60€</p></div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-box-open"></i></div>
+                    <div><h3>Devoluciones fáciles</h3><p>30 días para cambiar de opinión</p></div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                    <div><h3>Pago seguro</h3><p>100% protegido</p></div>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container main-content">
+        <!-- Filters Section -->
+        <section class="filters-section" id="coleccion">
+            <div class="section-header">
+                <h2 class="section-title">Nuestra <span class="gradient-text">Colección</span></h2>
+                <p class="section-subtitle">Filtra y encuentra tus zapatillas ideales</p>
+            </div>
+            
+            <div class="filters-container">
+                <div class="filter-group">
+                    <h3 class="filter-title">Categoría</h3>
+                    <div class="filter-chips">
+                        <button class="filter-chip active" data-filter="all">Todas</button>
+                        <button class="filter-chip" data-filter="running">Running</button>
+                        <button class="filter-chip" data-filter="basketball">Basketball</button>
+                        <button class="filter-chip" data-filter="lifestyle">Lifestyle</button>
+                        <button class="filter-chip" data-filter="training">Training</button>
+                    </div>
+                </div>
+                
+                <div class="filter-group">
+                    <h3 class="filter-title">Marca</h3>
+                    <div class="brand-filters">
+                        <button class="brand-filter active" data-brand="all">
+                            <span class="brand-mark" aria-hidden="true">ALL</span>
+                            <span>Todas</span>
+                        </button>
+                        <button class="brand-filter" data-brand="nike">
+                            <span class="brand-mark" aria-hidden="true">NIKE</span>
+                            <span>Nike</span>
+                        </button>
+                        <button class="brand-filter" data-brand="adidas">
+                            <span class="brand-mark" aria-hidden="true">adidas</span>
+                            <span>Adidas</span>
+                        </button>
+                        <button class="brand-filter" data-brand="jordan">
+                            <span class="brand-mark" aria-hidden="true">JORDAN</span>
+                            <span>Jordan</span>
+                        </button>
+                        <button class="brand-filter" data-brand="puma">
+                            <span class="brand-mark" aria-hidden="true">PUMA</span>
+                            <span>Puma</span>
+                        </button>
+                        <button class="brand-filter" data-brand="newbalance">
+                            <span class="brand-mark" aria-hidden="true">NB</span>
+                            <span>New Balance</span>
+                        </button>
+                        <button class="brand-filter" data-brand="converse">
+                            <span class="brand-mark" aria-hidden="true">CONVERSE</span>
+                            <span>Converse</span>
+                        </button>
+                        <button class="brand-filter" data-brand="vans">
+                            <span class="brand-mark" aria-hidden="true">VANS</span>
+                            <span>Vans</span>
+                        </button>
+                        <button class="brand-filter" data-brand="reebok">
+                            <span class="brand-mark" aria-hidden="true">Reebok</span>
+                            <span>Reebok</span>
+                        </button>
+                        <button class="brand-filter" data-brand="asics">
+                            <span class="brand-mark" aria-hidden="true">ASICS</span>
+                            <span>ASICS</span>
+                        </button>
+                        <button class="brand-filter" data-brand="underarmour">
+                            <span class="brand-mark" aria-hidden="true">UA</span>
+                            <span>Under Armour</span>
+                        </button>
+                        <button class="brand-filter" data-brand="balenciaga">
+                            <span class="brand-mark" aria-hidden="true">BALENCIAGA</span>
+                            <span>Balenciaga</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="filter-group price-filter">
+                    <div class="price-header">
+                        <h3 class="filter-title">Rango de Precio</h3>
+                        <span class="price-value" id="price-value">$0 - $1000</span>
+                    </div>
+                    <input type="range" id="price-slider" min="0" max="1000" step="25" value="1000" class="price-slider" aria-label="Precio máximo">
+                    <div class="price-labels">
+                        <span>$0</span>
+                        <span>$500</span>
+                        <span>$1000</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="sort-container">
+                <select class="sort-select" aria-label="Ordenar productos">
+                    <option value="featured">Destacados</option>
+                    <option value="price-low">Precio: Menor a Mayor</option>
+                    <option value="price-high">Precio: Mayor a Menor</option>
+                    <option value="popular">Más Populares</option>
+                    <option value="new">Más Nuevos</option>
+                </select>
+            </div>
+        </section>
+
+        <!-- Products Grid -->
+        <section class="products-section">
+            <div class="products-grid" id="products-grid">
+                <!-- Products will be loaded here -->
+            </div>
+            
+            <div class="products-footer">
+                <div class="products-count" id="products-count">
+                    Mostrando <span class="count-number">0</span> productos
+                </div>
+                <button class="btn-load-more" id="load-more">
+                    <span>Cargar más</span>
+                    <i class="fas fa-spinner"></i>
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Product Modal -->
+    <div class="modal-overlay" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-container product-modal">
+            <button class="modal-close" id="modal-close" type="button" aria-label="Cerrar detalle del producto">
+                <i class="fas fa-times"></i>
+            </button>
+            
+            <div class="modal-content">
+                <div class="product-gallery">
+                    <div class="main-image-container">
+                        <img id="modal-main-image" src="" alt="" class="main-image" width="900" height="900" decoding="async">
+                        <button class="gallery-nav prev-btn" type="button" aria-label="Imagen anterior">
+                            <i class="fas fa-chevron-left"></i>
+                        </button>
+                        <button class="gallery-nav next-btn" type="button" aria-label="Imagen siguiente">
+                            <i class="fas fa-chevron-right"></i>
+                        </button>
+                    </div>
+                    
+                    <div class="thumbnail-scroll">
+                        <div class="thumbnail-container" id="thumbnail-container">
+                            <!-- Thumbnails will be loaded here -->
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="product-details">
+                    <div class="product-header">
+                        <span class="product-brand" id="modal-brand"></span>
+                        <h2 id="modal-title"></h2>
+                        <div class="product-rating">
+                            <div class="stars" id="modal-stars"></div>
+                            <span class="review-count" id="modal-reviews">(0 reviews)</span>
+                        </div>
+                    </div>
+                    
+                    <div class="product-price-section">
+                        <div class="price-container">
+                            <span class="current-price" id="modal-price"></span>
+                            <span class="original-price" id="modal-original-price"></span>
+                            <span class="discount-badge" id="modal-discount"></span>
+                        </div>
+                        <div class="stock-status in-stock">
+                            <i class="fas fa-check-circle"></i>
+                            <span>En stock</span>
+                        </div>
+                    </div>
+                    
+                    <div class="product-description">
+                        <h3>Descripción</h3>
+                        <p id="modal-description"></p>
+                    </div>
+                    
+                    <div class="product-options">
+                        <div class="option-group" id="color-option-group">
+                            <h3>Color</h3>
+                            <div class="color-options" id="color-options">
+                                <!-- Color options will be loaded here -->
+                            </div>
+                        </div>
+                        
+                        <div class="option-group">
+                            <h3>Tamaño</h3>
+                            <div class="size-options" id="size-options">
+                                <!-- Size options will be loaded here -->
+                            </div>
+                            <a href="#" class="size-guide-link">
+                                <i class="fas fa-ruler"></i>
+                                Guía de tallas
+                            </a>
+                        </div>
+                        
+                        <div class="option-group">
+                            <h3>Cantidad</h3>
+                            <div class="quantity-selector">
+                                <button class="quantity-btn minus-btn" type="button" aria-label="Reducir cantidad">
+                                    <i class="fas fa-minus"></i>
+                                </button>
+                                <input type="number" id="quantity-input" value="1" min="1" max="10">
+                                <button class="quantity-btn plus-btn" type="button" aria-label="Aumentar cantidad">
+                                    <i class="fas fa-plus"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-actions">
+                        <button class="btn-primary add-to-cart-btn" id="modal-add-to-cart">
+                            <i class="fas fa-shopping-bag"></i>
+                            Añadir al Carrito
+                        </button>
+                        <button class="btn-secondary wishlist-modal-btn" type="button" aria-pressed="false">
+                            <i class="far fa-heart"></i>
+                            Añadir a Favoritos
+                        </button>
+                    </div>
+                    
+                    <div class="product-features">
+                        <div class="feature">
+                            <i class="fas fa-shipping-fast"></i>
+                            <div>
+                                <h4>Envío Gratis</h4>
+                                <p>Entrega en 2-3 días</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <div>
+                                <h4>Garantía</h4>
+                                <p>2 años de garantía</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cart Sidebar -->
+    <aside class="cart-sidebar" id="cart-sidebar" aria-label="Carrito de compra">
+        <div class="cart-header">
+            <h3>Tu Carrito</h3>
+            <button class="cart-close" id="cart-close" type="button" aria-label="Cerrar carrito">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be loaded here -->
+            <div class="empty-cart">
+                <div class="empty-cart-icon">
+                    <i class="fas fa-shopping-bag"></i>
+                </div>
+                <h4>Tu carrito está vacío</h4>
+                <p>Añade algunos productos para comenzar</p>
+                <button class="btn-primary continue-shopping" id="continue-shopping">
+                    Seguir Comprando
+                </button>
+            </div>
+        </div>
+        
+        <div class="cart-summary" id="cart-summary">
+            <div class="summary-row">
+                <span>Subtotal</span>
+                <span id="cart-subtotal">$0.00</span>
+            </div>
+            <div class="summary-row">
+                <span>Envío</span>
+                <span id="cart-shipping">Gratis</span>
+            </div>
+            <div class="summary-row total">
+                <span>Total</span>
+                <span id="cart-total">$0.00</span>
+            </div>
+            
+            <button class="btn-primary checkout-btn" id="checkout-btn">
+                Proceder al Pago
+                <i class="fas fa-arrow-right"></i>
+            </button>
+        </div>
+    </aside>
+
+    <!-- Notification Toast -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- Footer -->
+    <footer class="footer" id="nosotros">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-copy">
+                    <p>Diseñado para moverte diferente.</p>
+                    <span>SportStep · Madrid · 2026</span>
+                </div>
+                <div class="footer-center">
+                    <div class="footer-logo">
+                        <i class="fas fa-shoe-prints"></i>
+                        <h3>SportStep</h3>
+                    </div>
+                    <div class="footer-nav">
+                        <a href="#coleccion">Colección</a>
+                        <a href="#coleccion">Running</a>
+                        <a href="#coleccion">Lifestyle</a>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link" aria-label="Telegram"><i class="fab fa-telegram-plane"></i></a>
+                    <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 SportStep. Todos los derechos reservados.</p>
+                <div class="footer-links">
+                    <a href="#">Términos y Condiciones</a>
+                    <a href="#">Política de Privacidad</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>

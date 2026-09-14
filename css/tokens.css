@@ -1,0 +1,75 @@
+:root {
+    color-scheme: light;
+    --primary-color: #66584c;
+    --primary-light: #b6a28e;
+    --primary-dark: #1e1e1c;
+    --secondary-color: #a78f78;
+    --accent-color: #a78f78;
+    --success-color: #5f7162;
+    --danger-color: #984f49;
+
+    --bg-primary: #f4f1ec;
+    --bg-secondary: #eae4dc;
+    --bg-tertiary: #ddd5cb;
+    --bg-card: #faf8f4;
+    --bg-modal: rgba(250, 248, 244, 0.97);
+    --text-primary: #1e1e1c;
+    --text-secondary: #5f5a54;
+    --text-tertiary: #645f59;
+    --text-light: #ffffff;
+    --border-color: rgba(30, 30, 28, 0.10);
+
+    --shadow-sm: 0 4px 14px rgba(30, 30, 28, 0.05);
+    --shadow-md: 0 14px 34px rgba(30, 30, 28, 0.07);
+    --shadow-lg: 0 24px 54px rgba(30, 30, 28, 0.09);
+    --shadow-xl: 0 34px 72px rgba(30, 30, 28, 0.11);
+    --shadow-2xl: 0 42px 90px rgba(30, 30, 28, 0.14);
+    --glass-bg: rgba(250, 248, 244, 0.88);
+    --glass-border: rgba(30, 30, 28, 0.09);
+    --blur-bg: blur(18px);
+
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 0.75rem;
+    --spacing-md: 1rem;
+    --spacing-lg: 1.5rem;
+    --spacing-xl: 2rem;
+    --spacing-2xl: 3rem;
+    --radius-sm: 0.5rem;
+    --radius-md: 0.75rem;
+    --radius-lg: 1rem;
+    --radius-xl: 1.35rem;
+    --radius-2xl: 2rem;
+    --radius-full: 9999px;
+    --transition-fast: 150ms ease;
+    --transition-normal: 250ms ease;
+    --transition-slow: 350ms ease;
+
+    --gradient-primary: linear-gradient(135deg, #1e1e1c 0%, #5e5953 100%);
+    --gradient-secondary: linear-gradient(135deg, #8f7863 0%, #a78f78 100%);
+    --gradient-dark: linear-gradient(135deg, #1e1e1c 0%, #343330 100%);
+}
+
+.dark-mode {
+    color-scheme: dark;
+    --primary-color: #c2ad98;
+    --primary-light: #d8cabd;
+    --primary-dark: #f4f1ec;
+    --secondary-color: #b59e88;
+    --accent-color: #b59e88;
+    --bg-primary: #1e1e1c;
+    --bg-secondary: #282724;
+    --bg-tertiary: #373531;
+    --bg-card: #252421;
+    --bg-modal: rgba(35, 34, 31, 0.98);
+    --text-primary: #f4f1ec;
+    --text-secondary: #c4beb6;
+    --text-tertiary: #a9a29a;
+    --border-color: rgba(244, 241, 236, 0.12);
+    --glass-bg: rgba(37, 36, 33, 0.90);
+    --glass-border: rgba(244, 241, 236, 0.10);
+    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.24);
+    --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.3);
+    --shadow-lg: 0 18px 40px rgba(0, 0, 0, 0.36);
+    --shadow-xl: 0 28px 60px rgba(0, 0, 0, 0.42);
+    --shadow-2xl: 0 36px 80px rgba(0, 0, 0, 0.56);
+}
